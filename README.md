@@ -4,9 +4,11 @@ Wave Off is a revision app for the British Skydiving AFF ground school & Level 1
 
 The content follows the ground school topics in the Operations Manual, then the AFF levels, malfunctions, canopy flight, landings & kit. I revise with section quizzes, a 2-minute drill, a malfunction spotter, a timed handle drill & a mock written exam. Wherever it disagrees with my instructors or the Operations Manual, they win.
 
-## Hosting on GitHub Pages
+## Live site
 
-Create a public repository & upload `index.html` to the root. In Settings, open Pages, choose Deploy from a branch, select `main` & `/ (root)` and save. The site goes live at `https://<username>.github.io/<repo>/` after a minute or 2.
+https://jbourton.github.io/Wave-Off---An-AFF-Revision-Tool/
+
+To prevent storage clearing on browser's like safari, it's best to add to home screen as an app on mobile.
 
 ## Saving scores
 
