@@ -1,0 +1,9 @@
+{
+  "name": "wave-off",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AFF revision app with optional Neon sync",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  }
+}
